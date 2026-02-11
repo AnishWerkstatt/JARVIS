@@ -33,11 +33,11 @@ GREETINGS_RES = ["always there for you sir", "i am ready sir",
                  "your wish my command", "how can i help you sir?", "i am online and ready sir"]
 
 EMAIL_DIC = {
-    'myself': 'atharvaaingle@gmail.com',
-    'my official email': 'atharvaaingle@gmail.com',
-    'my second email': 'atharvaaingle@gmail.com',
-    'my official mail': 'atharvaaingle@gmail.com',
-    'my second mail': 'atharvaaingle@gmail.com'
+    'myself': 'your_email@example.com',
+    'my official email': 'your_email@example.com',
+    'my second email': 'your_email@example.com',
+    'my official mail': 'your_email@example.com',
+    'my second mail': 'your_email@example.com'
 }
 
 CALENDAR_STRS = ["what do i have", "do i have plans", "am i busy"]
